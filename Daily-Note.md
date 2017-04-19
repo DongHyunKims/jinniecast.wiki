@@ -73,3 +73,15 @@
      2. Found several player component tutorial e.g) [link](https://www.sitepoint.com/quick-tip-video-player-component-react/)  
    - 질문
      1. 없음.
+---
+## 170419
+### 김동현
+   - 내일 목표
+     1. 리엑트 엘범 리스트의 component 완성.
+     2. mongo DB 학습.
+     3. 기능 백로그 작성.
+   - 회고
+     1. 리엑트를 이용한 엘범 리스트를 구현 하였다. css를 flex를 적용하고 css 애니메이션을 사용하면 많은 문제가 생긴다.
+     2. 프로젝트의 기능 백로그를 더 자세하게 작성 해야 할것 같다.
+   - 질문
+     1. 없음.
