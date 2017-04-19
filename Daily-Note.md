@@ -65,3 +65,11 @@
    - 질문
      1. 없음.
 
+### Sujin
+   - 내일 목표
+     1. Complete watching egghead Video 
+   - 회고
+     1. Need to understand React LifeCycle methods
+     2. Found several player component tutorial e.g) [link](https://www.sitepoint.com/quick-tip-video-player-component-react/)  
+   - 질문
+     1. 없음.
