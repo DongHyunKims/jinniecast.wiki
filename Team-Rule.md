@@ -82,7 +82,7 @@ Update communication Function
 ## Stack
 - node.js
 - react
-- moongo / mysql
+- moongo
 - lint
 - less, sass
 - css3, html5 , javascript
