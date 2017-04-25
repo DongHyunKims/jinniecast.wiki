@@ -178,5 +178,15 @@
    - 질문
      1. git 이슈 제목이 상이한듯. 
 
+### 김동현
+   - 내일 목표
+     1. playlist menu 완료.
+     2. CRA, EXPRESS connect 연습.
+   - 회고
+     1. playlist css 작업에서 많은 시간을 소비.
+     2. mistakelog 꼭 남기기!!! 실수를 자산으로 바꾸자!
+   - 질문
+     1. git 이슈 제목 상의하면 좋을듯!! convention 추가
+
 
 
