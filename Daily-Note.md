@@ -157,3 +157,11 @@
    - 질문
      없음.
 
+### 김세윤
+   - 내일 목표
+     1. CRA, Express.js 환경 구축하기
+   - 회고
+     1. React의 lifeCylce의 shouldcomponentupdate의 이용해서 필요없는 render를 줄여봐야 겠다.
+   - 질문
+     1. 없음
+
