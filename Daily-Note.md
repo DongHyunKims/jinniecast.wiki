@@ -227,5 +227,20 @@
    - 질문
      1. 왜 mouseOver, mouseOutr이 연쇄적으로 일어날까요??
 
+---
 
 ## 170427
+
+### 김세윤
+   - 내일 목표
+     1. searchList 무한 스크롤링
+     2. duration 값 읽기 쉬운 값으로 변환 (PT6M23S  -> 06:23)
+
+   - 회고
+     1. viewCount, duration 가져오기
+     2. utube DATA API에서 받아온 값중에 쓰는 값들만 따로 저장
+     3. 받아온 데이터를 사용하여 다시 데이터를 받아오는 부분을 promise로 만들려 했으나 아직 미숙하여 다시 원래대로 ajax(ajax()) 호출
+        추후 다시 변환예정
+
+   - 질문
+     1. searchList 목록에서 add 버튼 모양을 어떻게 할 것인가
