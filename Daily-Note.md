@@ -244,3 +244,14 @@
 
    - 질문
      1. searchList 목록에서 add 버튼 모양을 어떻게 할 것인가
+
+### 김동현
+   - 내일 목표
+     1. 전체 선택과 삭제버튼 구현(이벤트)
+     2. CRA, express 환경 구축
+     3. 무한 스크롤링 구현 
+   - 회고
+     1. transition과 event.stopPropagation() 함수를 사용 하여 CSS를 조작해 보았다. 
+     2. shouldComponentUpate등 lifecycle 메소드를 잘 사용 해야 겠다. 쓸데없는 렌더링이 많이 일어난다.
+   - 질문
+     없음.
