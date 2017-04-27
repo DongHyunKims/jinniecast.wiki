@@ -220,9 +220,12 @@
 ### 김동현
    - 내일 목표
      1. playlist menu 완료
-     2. CRA, express 환경 구축
+     2. CRA, express 환경 구현
+     3. 무한 스크롤링 구현 
    - 회고
-     1. css가 좀더 익숙해 져야 할듯 하다.. 너무 오래 걸린다.
-     2. mouseOver, mouseOut 공부 필요.
+     1. css가 좀더 익숙해 져야 할듯 하다.. 너무 오래 걸린다. mouseOver, mouseOut 공부 필요.
    - 질문
      1. 왜 mouseOver, mouseOutr이 연쇄적으로 일어날까요??
+
+
+## 170427
