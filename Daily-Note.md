@@ -31,7 +31,7 @@
      1. 앨범 추가하기 버튼 누르면 체크된 모든 ADD버튼 해제하기 구현
         - MainList(최상위 콤포넌트)에서 isAllClearAddBtn 이라는 state값을 만들었다. 이값을 이용해서 앨범 추가하기 버튼을 누르면 
           true값으로 바뀌게 setState설정하였다. 그러면 SearchListItem(하위콤포넌트)에서 props로 받아 true이면 add버튼의 상태값을 
-          모두 초기화 시키도록 setState로 렌더링 할 수 있도록 하였다. 여기서 문제점은 setState를 통해 rendering 중에 하위 콤포넌
+          모두 초기화 시키도록 setState로 렌더링 할 수 있도록 하였다. 여기서 문제점은 setState를 통해 render 중에 하위 콤포넌
           트에서 또다시 setState를 하면 무한루프에 빠진다. 따라서 이를 해결하기 위해 리액트 라이프사이클 중
           componentWillReceiveProps를 사용하니 문제가 해결되었다.
           (componentWillReceiveProps는 상위 콤포넌트에서 setState호출로 하위콤포넌트의 props값이 변경 되었을때 하위콤포넌트의 값
