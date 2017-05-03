@@ -21,6 +21,29 @@
      2. 메인페이지의 페이징 처리를 어떻게 해야 할까?
 
 ---
+## 170503
+### 김세윤
+- 내일 목표
+     1. 밀리세컨드로 바꾼 duration 형식 01:30:20형식으로 바꾸기
+     2. 검색하기전 mainList에 검색어를 입력하시오 문구 띄우기
+
+- 회고
+     1. 앨범 추가하기 버튼 누르면 체크된 모든 ADD버튼 해제하기 구현
+        - MainList(최상위 콤포넌트)에서 isAllClearAddBtn 이라는 state값을 만들었다. 이값을 이용해서 앨범 추가하기 버튼을 누르면 
+          true값으로 바뀌게 setState설정하였다. 그러면 SearchListItem(하위콤포넌트)에서 props로 받아 true이면 add버튼의 상태값을 
+          모두 초기화 시키도록 setState로 렌더링 할 수 있도록 하였다. 여기서 문제점은 setState를 통해 rendering 중에 하위 콤포넌
+          트에서 또다시 setState를 하면 무한루프에 빠진다. 따라서 이를 해결하기 위해 리액트 라이프사이클 중
+          componentWillReceiveProps를 사용하니 문제가 해결되었다.
+          (componentWillReceiveProps는 상위 콤포넌트에서 setState호출로 하위콤포넌트의 props값이 변경 되었을때 하위콤포넌트의 값
+           을 setState를 해줄때 사용하면 될듯 하다. 이안에서 setState를 하면 추가 render를 하지 않는다.)
+     2. searchList에서 add버튼으로 추가되어진 객체로 만들어진 배열 서버로 저장하기 구현 중
+        - 몽고디비로 앨범아이디 값을 찾아 해당 앨범에 플레이리스트 값만 insert 해주면되는데 잘안되네... 추가 공부중
+
+- 질문
+     1. 없음
+
+
+---
 ## 170502
 ### 김세윤
 - 내일 목표
