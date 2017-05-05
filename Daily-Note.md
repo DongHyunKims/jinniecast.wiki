@@ -42,9 +42,9 @@
      2. 검색하기전 mainList에 검색어를 입력하시오 문구 띄우기
 
 - 회고
-     1. 몽고디비 서버연결이 잘 되지 않았다. 그 이유 서버에서 collection명과 db내의 collection명이 일치 하지 않았음.. 허무
-     2. playList와 searchList의 연결을 위해 serachList를 app.js 상위 콤포넌트로 옮기는 작업. 원래 있던 하위콤포넌트의 state와 함들을 거의다 옮김... app.js가 많이 커져버려 추후 수정할 필요를 느낀다. 
-     3. 동현님과 playList와 serachList를 연결하는 과정에서 완벽하지는 않지만 pair 프로그래밍은을 경험하였다.
+     1. 몽고디비 서버연결이 잘 되지 않았다. 그 이유는 서버에서 collection명과 db내의 collection명이 일치 하지 않았음.. 허무
+     2. playList와 searchList의 연결을 위해 serachList를 app.js 상위 콤포넌트로 옮기는 작업을 하였다. 기존에 있던 하위콤포넌트의 state와 함수들을 app.js로 모두 옮김... app.js가 많이 커져버려서 추후 수정할 필요를 느낀다. 
+     3. 동현님과 playList와 serachList를 연결하는 과정에서 완벽하지는 않지만 pair 프로그래밍을 경험하였다.
 
 - 질문
      1. 없음
