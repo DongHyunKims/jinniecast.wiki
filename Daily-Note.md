@@ -30,6 +30,7 @@
 
 - 회고
      1. '빅뱅' 검색시 serachList 목록이 안나오는 문제 해결.
+        https://github.com/DongHyunKims/jinniecast/issues/103
    
 
 - 질문
