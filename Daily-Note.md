@@ -31,6 +31,8 @@
 - 회고
      1. '빅뱅' 검색시 serachList 목록이 안나오는 문제 해결.
         https://github.com/DongHyunKims/jinniecast/issues/103
+     2. server에서 login과 관련된 router 분리
+     3. 회원가입할 경우 id가 email형식이 아닌경우 등록 안되고 경고문구 출력
    
 
 - 질문
