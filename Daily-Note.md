@@ -28,7 +28,9 @@
      1. 
 
 - 회고
-     1. library changeDuration function Unit Test
+     1. library changeDuration function, checkNumUnit function Unit Test
+         - Mocha libray를 이용하여 libs에 있는 함수 Unit Test
+     2. 1000단위 숫자마다 ','를 찍어주는 checkNumUnit libs에 추가
 
 - 질문
      1. 없음
