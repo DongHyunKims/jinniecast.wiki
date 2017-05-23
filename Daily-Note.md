@@ -22,15 +22,28 @@
 
 ---
 
-
-## 170522
+## 170523
 ### 김세윤
 - 내일 목표
      1. 
 
 - 회고
-     1. album이 선택되지 않은 경우 동영상 선택 후 album 추가 누르면 에러 버그 수정 중
-        (경고 토스트 창 우측 상단 생성)
+     1. library changeDuration function Unit Test
+
+- 질문
+     1. 없음
+
+---
+
+
+## 170522
+### 김세윤
+- 내일 목표
+     1. library changeDuration function Unit Test
+
+- 회고
+     1. album이 선택되지 않은 경우 동영상 선택 후 album 추가 누르면 에러 버그 수정
+     2. 상단 가운데 공용으로 사용할 수 있는 경고문구(snackbar) 생성
 
 - 질문
      1. 없음
